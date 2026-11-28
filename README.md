@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard that analyses mobile phone sales across brands, models, cities, payment methods and customer ratings.
 
-![Dashboard Preview]
+![Dashboard Preview](dashboard.png)
 
 ## Objective
 Understand what drives mobile sales at Croma: which brands and models perform best, when customers buy, how they pay, and how satisfied they are.
